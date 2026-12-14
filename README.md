@@ -23,7 +23,7 @@ I'm a B.Tech student building practical web applications and exploring AI, LLMs 
 
 **Developer tools**
 
-![Tools](https://skillicons.dev/icons?i=git,github,vscode,figma,docker)
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,figma,docker,canva)
 
 
 ## <img src="./assets/projects.svg" alt="03 / FEATURED PROJECTS" width="100%" />
